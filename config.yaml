@@ -1,0 +1,17 @@
+seed: 42
+sample_rate: 16000
+segment_seconds: 0.8
+n_mels: 64
+hop_length: 160
+win_length: 400
+fmin: 125
+fmax: 7500
+train:
+  batch_size: 64
+  epochs: 50
+  lr: 1e-3
+  patience: 8
+labels:
+  # Replace with your actual label set if different
+  - cry
+  - not_cry

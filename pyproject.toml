@@ -1,0 +1,8 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+
+[project]
+name = "infantcry"
+version = "0.1.0"
+description = "Infant cry detection pipeline (UAC-Butembo)"
+requires-python = ">=3.9"
